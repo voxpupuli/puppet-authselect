@@ -4,12 +4,22 @@ All notable changes to this project will be documented in this file.
 Each new release typically also includes the latest modulesync defaults.
 These should not affect the functionality of the module.
 
+## [v2.1.0](https://github.com/voxpupuli/puppet-authselect/tree/v2.1.0) (2026-12-07)
+
+[Full Changelog](https://github.com/voxpupuli/puppet-authselect/compare/v2.0.0...v2.1.0)
+
+**Implemented enhancements:**
+
+- Allow any authselect profile ID as base\_profile and pass authselect commands as arrays [\#33](https://github.com/voxpupuli/puppet-authselect/pull/33) ([hcaballero2](https://github.com/hcaballero2))
+- Update requirements to allow OpenVox 9 [\#30](https://github.com/voxpupuli/puppet-authselect/pull/30) ([sebastianrakel](https://github.com/sebastianrakel))
+
 ## [v2.0.0](https://github.com/voxpupuli/puppet-authselect/tree/v2.0.0) (2026-09-14)
 
 [Full Changelog](https://github.com/voxpupuli/puppet-authselect/compare/1.1.2...v2.0.0)
 
 **Breaking changes:**
 
+- Drop EoL CentOS 8 [\#28](https://github.com/voxpupuli/puppet-authselect/pull/28) ([bastelfreak](https://github.com/bastelfreak))
 - Drop EoL EL7 support [\#27](https://github.com/voxpupuli/puppet-authselect/pull/27) ([bastelfreak](https://github.com/bastelfreak))
 - Drop puppet, update openvox minimum version to 8.19 [\#17](https://github.com/voxpupuli/puppet-authselect/pull/17) ([TheMeier](https://github.com/TheMeier))
 - Drop EoL Puppet 6 [\#8](https://github.com/voxpupuli/puppet-authselect/pull/8) ([bastelfreak](https://github.com/bastelfreak))
